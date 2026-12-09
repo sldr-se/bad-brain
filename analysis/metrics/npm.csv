@@ -6503,3 +6503,15 @@ date,package,downloads_last_week
 2026-12-08T22:48:17Z,@memvid/sdk-win32-x64-msvc,164
 2026-12-08T22:48:17Z,@memvid/sdk-linux-arm64-gnu,14844
 2026-12-08T22:48:17Z,@memvid/cli-linux-arm64,23
+2026-12-09T08:37:18Z,@memvid/sdk,22610
+2026-12-09T08:37:18Z,memvid-cli,3423
+2026-12-09T08:37:18Z,memvid-mind,6
+2026-12-09T08:37:18Z,@memvid/cli-darwin-arm64,60
+2026-12-09T08:37:18Z,@memvid/cli-win32-x64,48
+2026-12-09T08:37:18Z,@memvid/cli-linux-x64,3371
+2026-12-09T08:37:18Z,@memvid/sdk-darwin-arm64,170
+2026-12-09T08:37:18Z,@memvid/sdk-darwin-x64,149
+2026-12-09T08:37:18Z,@memvid/sdk-linux-x64-gnu,7888
+2026-12-09T08:37:18Z,@memvid/sdk-win32-x64-msvc,164
+2026-12-09T08:37:18Z,@memvid/sdk-linux-arm64-gnu,14844
+2026-12-09T08:37:18Z,@memvid/cli-linux-arm64,23
